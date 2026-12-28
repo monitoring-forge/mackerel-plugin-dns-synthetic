@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.0.15](https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/compare/v0.0.14...v0.0.15) - 2026-12-28
+
+- ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/57
+- go: bump the dependencies group across 1 directory with 4 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/59
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/63
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/66
+- ci: bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/61
+- go: bump the dependencies group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/65
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/67
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/68
+
 ## [v0.0.14](https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/compare/v0.0.13...v0.0.14) - 2026-11-01
 
 - go: bump the dependencies group across 1 directory with 5 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/38
