@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.0.16](https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/compare/v0.0.15...v0.0.16) - 2027-01-02
+
+- go: bump github.com/montanaflynn/stats from 0.16.0 to 0.16.2 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/69
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/71
+
 ## [v0.0.15](https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/compare/v0.0.14...v0.0.15) - 2026-12-28
 
 - ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-dns-synthetic/pull/57
